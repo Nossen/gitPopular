@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-11-28 (Asia/Shanghai)
+## 最新榜单：2026-11-29 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 26 | 143,535 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 19 | 24,363 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 3 | [4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi) | portwatch-vi 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 18 | 7,171 | JavaScript | `联网 Agent` `信息抓取` `自动化` `AI 编程` `大模型` | ★★★☆☆ | 高 |
-| 4 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude-BugHunter 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 18 | 27,007 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★★☆ | 高 |
-| 5 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 18 | 82,763 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
-| 6 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | 100x-engineer-skill 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 1,592 | JavaScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★☆☆☆ | 中 |
-| 7 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 15 | 481,949 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 高 |
-| 8 | [Red2076-arch/waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows) | waifu2x-image-upscaler-windows 把 AI 工程知识组织成可跟练路径，适合系统学习和团队培训。 | 15 | 1,117 | C++ | `AI 教程` `学习路径` `工程实践` `AI 编程` `智能体` | ★★☆☆☆ | 中 |
-| 9 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | Hentai-Park 围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 15 | 1,551 | Dart | `开发工具` `Dart` `高增长` | ★★☆☆☆ | 中 |
-| 10 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | gitdesk-windows 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 14 | 1,422 | C# | `智能体` `自动化` `工具调用` `AI 编程` `AI 教程` | ★★☆☆☆ | 高 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 26 | 144,853 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | demolab 围绕「Skills, prompts, and scripts used to build and reproduce Gemini model demos」提供 AI 相关开源能力，适合快速评估和原型验证。 | 20 | 2,873 | 未知 | `AI 编程` `大模型` `智能体` `模型推理` `开发工具` | ★★☆☆☆ | 低 |
+| 3 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | dsh-our-free-model 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 19 | 90,570 | JavaScript | `智能体` `自动化` `工具调用` `大模型` `AI 编程` | ★★★★☆ | 中 |
+| 4 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude-BugHunter 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 18 | 28,243 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★★☆ | 高 |
+| 5 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 17 | 483,099 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 高 |
+| 6 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | auto-ontology 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 17 | 17,571 | Python | `RAG` `知识库` `上下文` `大模型` `智能体` | ★★★☆☆ | 高 |
+| 7 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 16 | 25,490 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
+| 8 | [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) | llm.asm 把 AI 工程知识组织成可跟练路径，适合系统学习和团队培训。 | 14 | 3,553 | Assembly | `AI 教程` `学习路径` `工程实践` `大模型` `AI 设计` | ★★★☆☆ | 中 |
+| 9 | [obra/superpowers](https://github.com/obra/superpowers) | superpowers 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 14 | 329,691 | Shell | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★★ | 低 |
+| 10 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | firecrawl 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 13 | 212,777 | TypeScript | `联网 Agent` `信息抓取` `自动化` `智能体` `大模型` | ★★★★★ | 高 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-11-28.json](data/2026-11-28.json)
-- Markdown 归档：[reports/2026-11-28.md](reports/2026-11-28.md)
+- JSON 数据：[data/2026-11-29.json](data/2026-11-29.json)
+- Markdown 归档：[reports/2026-11-29.md](reports/2026-11-29.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
