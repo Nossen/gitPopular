@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-11-30 (Asia/Shanghai)
+## 最新榜单：2026-12-01 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 27 | 146,986 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude-BugHunter 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 22 | 29,760 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★★☆ | 高 |
-| 3 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Ghost-Downloader-3 围绕「The only downloader you need. 下载器的集大成者。」提供 AI 相关开源能力，适合快速评估和原型验证。 | 16 | 21,810 | Python | `AI 编程` `智能体` `多模态` `NLP` `开发工具` | ★★★★☆ | 中 |
-| 4 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | dsh-our-free-model 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 91,338 | JavaScript | `智能体` `自动化` `工具调用` `大模型` `AI 编程` | ★★★★☆ | 中 |
-| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 13 | 26,630 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 6 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 12 | 484,480 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 高 |
-| 7 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | diagram-design 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 11 | 76,034 | HTML | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
-| 8 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | clipy 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 11 | 1,674 | Rust | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★☆☆☆ | 高 |
-| 9 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | app-store-compliance 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 11 | 9,620 | Shell | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 低 |
-| 10 | [obra/superpowers](https://github.com/obra/superpowers) | superpowers 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 11 | 330,530 | Shell | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★★ | 低 |
+| 1 | [QuixiAI/nvdriver](https://github.com/QuixiAI/nvdriver) | nvdriver 围绕「nvdriver」提供 AI 相关开源能力，适合快速评估和原型验证。 | 21 | 3,371 | Rust | `多模态` `大模型` `RAG` `模型推理` `Rust` | ★★★☆☆ | 中 |
+| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 16 | 28,120 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 149,118 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 13 | 485,824 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 高 |
+| 5 | [willow58-lab/path-of-exile-price-checker](https://github.com/willow58-lab/path-of-exile-price-checker) | path-of-exile-price-checker 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 13 | 1,330 | TypeScript | `金融分析` `投研` `自动化` `AI 编程` `智能体` | ★★☆☆☆ | 中 |
+| 6 | [Moth234-blip/nvidia-driver-profile-editor](https://github.com/Moth234-blip/nvidia-driver-profile-editor) | nvidia-driver-profile-editor 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 12 | 1,298 | C# | `AI 编程` `开发工具` `工作流` `多模态` `模型推理` | ★★☆☆☆ | 高 |
+| 7 | [Dpro-at/Girru](https://github.com/Dpro-at/Girru) | Girru 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 11 | 1,287 | TypeScript | `上下文管理` `Agent` `Token 优化` `智能体` `AI 编程` | ★★☆☆☆ | 高 |
+| 8 | [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) | Unlimited-SVG 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 10 | 1,117 | Python | `联网 Agent` `信息抓取` `自动化` `AI 编程` `大模型` | ★★☆☆☆ | 高 |
+| 9 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | dsh-our-free-model 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 10 | 92,133 | JavaScript | `智能体` `自动化` `工具调用` `大模型` `AI 编程` | ★★★★☆ | 中 |
+| 10 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | foxhound 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 2,535 | Rust | `AI 编程` `开发工具` `工作流` `RAG` `多模态` | ★★☆☆☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-11-30.json](data/2026-11-30.json)
-- Markdown 归档：[reports/2026-11-30.md](reports/2026-11-30.md)
+- JSON 数据：[data/2026-12-01.json](data/2026-12-01.json)
+- Markdown 归档：[reports/2026-12-01.md](reports/2026-12-01.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
