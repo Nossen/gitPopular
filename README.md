@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-03 (Asia/Shanghai)
+## 最新榜单：2026-12-04 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 29 | 154,421 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 2 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | forma 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 27 | 5,312 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
-| 3 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 21 | 488,608 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 高 |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 20 | 31,343 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 5 | [KevRojo/Dulus](https://github.com/KevRojo/Dulus) | Dulus 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 19 | 2,400 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `OpenAI` | ★★☆☆☆ | 高 |
-| 6 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | awesome-design-md 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 18 | 132,206 | 未知 | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★★ | 高 |
-| 7 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 16 | 338,643 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
-| 8 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | hallmark 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 66,266 | CSS | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
-| 9 | [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) | dsh-our-free-model 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 93,686 | JavaScript | `智能体` `自动化` `工具调用` `大模型` `AI 编程` | ★★★★☆ | 中 |
-| 10 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 14 | 88,587 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | forma 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 29 | 7,298 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
+| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Claude-BugHunter 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 16 | 35,180 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★★☆ | 高 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 156,168 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 4 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 14 | 489,375 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 高 |
+| 5 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | agent_skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 15,823 | 未知 | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★☆☆ | 低 |
+| 6 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 11 | 32,075 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
+| 7 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 11 | 339,321 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
+| 8 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | hallmark 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 11 | 66,801 | CSS | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
+| 9 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | CLI-Anything 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 10 | 70,918 | Python | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★☆ | 高 |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ECC 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 9 | 316,445 | JavaScript | `安全研究` `工具链` `Agent` `智能体` `AI 编程` | ★★★★★ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-03.json](data/2026-12-03.json)
-- Markdown 归档：[reports/2026-12-03.md](reports/2026-12-03.md)
+- JSON 数据：[data/2026-12-04.json](data/2026-12-04.json)
+- Markdown 归档：[reports/2026-12-04.md](reports/2026-12-04.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
