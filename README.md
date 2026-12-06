@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-05 (Asia/Shanghai)
+## 最新榜单：2026-12-06 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | forma 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 20 | 9,294 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 19 | 157,982 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 3 | [MisaZhu/ewokos](https://github.com/MisaZhu/ewokos) | ewokos 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 3,014 | C | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★☆☆ | 中 |
-| 4 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | icm-architect 围绕「Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one」提供 AI 相关开源能力，适合快速评估和原型验证。 | 15 | 5,167 | Python | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 中 |
-| 5 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | awesome-design-md 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 134,475 | 未知 | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★★ | 高 |
-| 6 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | xerj 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 15 | 23,928 | Rust | `RAG` `知识库` `上下文` `智能体` `AI 编程` | ★★★★☆ | 高 |
-| 7 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 10 | 32,714 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 8 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 10 | 490,311 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 中 |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 9 | 340,278 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
-| 10 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 9 | 90,108 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | icm-architect 围绕「Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 6,988 | Python | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 中 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 18 | 159,855 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 3 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | awesome-design-md 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 18 | 135,617 | 未知 | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★★ | 高 |
+| 4 | [xerj-org/xerj](https://github.com/xerj-org/xerj) | xerj 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 18 | 25,091 | Rust | `RAG` `知识库` `上下文` `智能体` `AI 编程` | ★★★★☆ | 高 |
+| 5 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 围绕「现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 17 | 6,872 | Rust | `开发工具` `智能体` `AI 编程` `NLP` `AI 设计` | ★★★☆☆ | 中 |
+| 6 | [openai/mcpfs](https://github.com/openai/mcpfs) | mcpfs 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 2,408 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `RAG` | ★★☆☆☆ | 高 |
+| 7 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | forma 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 14 | 10,970 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
+| 8 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio 围绕「VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 11 | 124,212 | Python | `AI 编程` `智能体` `多模态` `模型推理` `开发工具` | ★★★★★ | 中 |
+| 9 | [awarexone/AXguard](https://github.com/awarexone/AXguard) | AXguard 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 10 | 970 | Python | `安全研究` `工具链` `Agent` `AI 编程` `安全` | ★★☆☆☆ | 高 |
+| 10 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ui-ux-pro-max-skill 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 10 | 159,827 | Python | `前端生成` `网站复刻` `AI 编程` `大模型` `NLP` | ★★★★★ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-05.json](data/2026-12-05.json)
-- Markdown 归档：[reports/2026-12-05.md](reports/2026-12-05.md)
+- JSON 数据：[data/2026-12-06.json](data/2026-12-06.json)
+- Markdown 归档：[reports/2026-12-06.md](reports/2026-12-06.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
