@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-08 (Asia/Shanghai)
+## 最新榜单：2026-12-09 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 36 | 165,989 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 2 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | FreeHand 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 26 | 7,649 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 3 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Strata 围绕「Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 23 | 57,512 | C++ | `模型推理` `大模型` `智能体` `RAG` `AI 编程` | ★★★★☆ | 高 |
-| 4 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | icm-architect 围绕「Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one」提供 AI 相关开源能力，适合快速评估和原型验证。 | 17 | 9,802 | Python | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 中 |
-| 5 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | Hentai-Park 围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 15 | 5,338 | TypeScript | `开发工具` `大模型` `TypeScript` `高增长` | ★★★☆☆ | 中 |
-| 6 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Game-Anything 把 AI 工程知识组织成可跟练路径，适合系统学习和团队培训。 | 14 | 3,421 | JavaScript | `AI 教程` `学习路径` `工程实践` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 13 | 9,042 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★☆☆ | 高 |
-| 8 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 12 | 34,712 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 9 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 12 | 66,806 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
-| 10 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitude 围绕「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 12 | 12,756 | Rust | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 高 |
+| 1 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | awesome-claude-trading 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 27 | 3,223 | Python | `金融分析` `投研` `自动化` `智能体` `大模型` | ★★★☆☆ | 中 |
+| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitude 围绕「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 20 | 14,517 | Rust | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 高 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 169,100 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 4 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | FreeHand 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 12 | 9,171 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
+| 5 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Strata 围绕「Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 12 | 58,704 | C++ | `模型推理` `大模型` `智能体` `RAG` `AI 编程` | ★★★★☆ | 高 |
+| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 15,487 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
+| 7 | [AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra) | ExecOrchestra 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 11 | 3,218 | Python | `RAG` `知识库` `上下文` `大模型` `智能体` | ★★★☆☆ | 高 |
+| 8 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | MRNote 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 11 | 1,184 | TypeScript | `RAG` `知识库` `上下文` `MCP` `智能体` | ★★☆☆☆ | 高 |
+| 9 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | demolab 围绕「Skills, prompts, and scripts used to build and reproduce Gemini model demos」提供 AI 相关开源能力，适合快速评估和原型验证。 | 10 | 6,289 | JavaScript | `AI 编程` `大模型` `智能体` `多模态` `模型推理` | ★★★☆☆ | 中 |
+| 10 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 10 | 68,221 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-08.json](data/2026-12-08.json)
-- Markdown 归档：[reports/2026-12-08.md](reports/2026-12-08.md)
+- JSON 数据：[data/2026-12-09.json](data/2026-12-09.json)
+- Markdown 归档：[reports/2026-12-09.md](reports/2026-12-09.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
