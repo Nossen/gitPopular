@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-09 (Asia/Shanghai)
+## 最新榜单：2026-12-10 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | awesome-claude-trading 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 27 | 3,223 | Python | `金融分析` `投研` `自动化` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitude 围绕「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 20 | 14,517 | Rust | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 高 |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 169,100 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 4 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | FreeHand 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 12 | 9,171 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 5 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Strata 围绕「Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 12 | 58,704 | C++ | `模型推理` `大模型` `智能体` `RAG` `AI 编程` | ★★★★☆ | 高 |
-| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 15,487 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
-| 7 | [AgenticOrgLab/ExecOrchestra](https://github.com/AgenticOrgLab/ExecOrchestra) | ExecOrchestra 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 11 | 3,218 | Python | `RAG` `知识库` `上下文` `大模型` `智能体` | ★★★☆☆ | 高 |
-| 8 | [mrnote-ai/MRNote](https://github.com/mrnote-ai/MRNote) | MRNote 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 11 | 1,184 | TypeScript | `RAG` `知识库` `上下文` `MCP` `智能体` | ★★☆☆☆ | 高 |
-| 9 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | demolab 围绕「Skills, prompts, and scripts used to build and reproduce Gemini model demos」提供 AI 相关开源能力，适合快速评估和原型验证。 | 10 | 6,289 | JavaScript | `AI 编程` `大模型` `智能体` `多模态` `模型推理` | ★★★☆☆ | 中 |
-| 10 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 10 | 68,221 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 32 | 172,489 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 2 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 26 | 12,756 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★☆☆ | 中 |
+| 3 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | quant-trading-math 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 23 | 2,971 | Python | `金融分析` `投研` `自动化` `AI 编程` `大模型` | ★★☆☆☆ | 高 |
+| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 17 | 43,983 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 中 |
+| 5 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 17 | 69,582 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
+| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 17 | 17,308 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
+| 7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitude 围绕「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 16 | 16,271 | Rust | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 高 |
+| 8 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | locally-uncensored 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 16 | 7,202 | TypeScript | `AI 视频` `内容生产` `多模态` `智能体` `大模型` | ★★★☆☆ | 高 |
+| 9 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | LangBot 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 13 | 21,613 | Python | `RAG` `知识库` `上下文` `智能体` `大模型` | ★★★★☆ | 高 |
+| 10 | [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) | liquid-glass 围绕「Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 12 | 5,112 | TypeScript | `AI 设计` `智能体` `开发工具` `TypeScript` `高增长` | ★★★☆☆ | 高 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-09.json](data/2026-12-09.json)
-- Markdown 归档：[reports/2026-12-09.md](reports/2026-12-09.md)
+- JSON 数据：[data/2026-12-10.json](data/2026-12-10.json)
+- Markdown 归档：[reports/2026-12-10.md](reports/2026-12-10.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
