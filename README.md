@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-10 (Asia/Shanghai)
+## 最新榜单：2026-12-11 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 32 | 172,489 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 2 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 26 | 12,756 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★☆☆ | 中 |
-| 3 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | quant-trading-math 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 23 | 2,971 | Python | `金融分析` `投研` `自动化` `AI 编程` `大模型` | ★★☆☆☆ | 高 |
-| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 17 | 43,983 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 中 |
-| 5 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 17 | 69,582 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
-| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 17 | 17,308 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★☆☆ | 高 |
-| 7 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | magnitude 围绕「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 16 | 16,271 | Rust | `AI 编程` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 高 |
-| 8 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | locally-uncensored 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 16 | 7,202 | TypeScript | `AI 视频` `内容生产` `多模态` `智能体` `大模型` | ★★★☆☆ | 高 |
-| 9 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | LangBot 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 13 | 21,613 | Python | `RAG` `知识库` `上下文` `智能体` `大模型` | ★★★★☆ | 高 |
-| 10 | [bilalgursen/liquid-glass](https://github.com/bilalgursen/liquid-glass) | liquid-glass 围绕「Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 12 | 5,112 | TypeScript | `AI 设计` `智能体` `开发工具` `TypeScript` `高增长` | ★★★☆☆ | 高 |
+| 1 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | all-uncensored-ai 围绕「Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 44 | 4,208 | Python | `大模型` `智能体` `RAG` `AI 编程` `多模态` | ★★★☆☆ | 高 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 35 | 175,319 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 24 | 46,380 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 中 |
+| 4 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | Hentai-Park 围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 24 | 7,979 | TypeScript | `开发工具` `大模型` `TypeScript` `高增长` | ★★★☆☆ | 中 |
+| 5 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 19 | 14,321 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★☆☆ | 中 |
+| 6 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | awesome-free-ai-apis 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 19 | 1,600 | Python | `AI 编程` `开发工具` `工作流` `RAG` `大模型` | ★★☆☆☆ | 高 |
+| 7 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | LangBot 帮助构建知识检索、记忆或图谱上下文，让 AI 更容易理解复杂资料。 | 17 | 22,818 | Python | `RAG` `知识库` `上下文` `智能体` `大模型` | ★★★★☆ | 高 |
+| 8 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 16 | 37,760 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
+| 9 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 15 | 70,583 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
+| 10 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 96,738 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-10.json](data/2026-12-10.json)
-- Markdown 归档：[reports/2026-12-10.md](reports/2026-12-10.md)
+- JSON 数据：[data/2026-12-11.json](data/2026-12-11.json)
+- Markdown 归档：[reports/2026-12-11.md](reports/2026-12-11.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
