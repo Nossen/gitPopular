@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T20:55:46.755483Z",
+  "generated_at": "2026-12-13T20:09:25.522211Z",
   "source": {
     "stars": "GH Archive WatchEvent",
     "metadata": "GitHub REST API",
@@ -28,8 +28,8 @@
         "flutter",
         "llm"
       ],
-      "yesterday_new_stars": 28,
-      "total_stars": 49317,
+      "yesterday_new_stars": 44,
+      "total_stars": 51696,
       "readme_url": "https://github.com/ccch1mneyyy/dsh-Go/blob/main/README.md",
       "ai_confidence": 0.73,
       "summary_zh": "该项目以 Dart 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括智能体与自动化工作流、大语言模型、AI 编程与代码理解、开发框架与 SDK；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
@@ -42,7 +42,7 @@
       "positioning_zh": "dsh-Go 是一个智能体/自动化工作流项目，核心目标是「dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。」。",
       "product_view_zh": "从产品/应用角度看，dsh-Go 更像一个流程中枢：把工具调用、上下文和任务步骤组织起来。如果团队正在把「dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。」落到真实工作流，它可以作为原型底座，用来验证自动化是否能减少人工切换。",
       "technical_view_zh": "技术选型上，它主要以 Dart 实现，可见工程信号包括API。README 和 topics 暗示其核心能力集中在智能体与自动化工作流、大语言模型、AI 编程与代码理解。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 28 stars，反映出：智能体正在从演示走向可执行工作流。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "trend_view_zh": "趋势上，该项目昨日新增 44 stars，反映出：智能体正在从演示走向可执行工作流。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
       "category_zh": "AI 编程工作流",
       "highlight_zh": "dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。",
       "target_users_zh": [
@@ -70,51 +70,51 @@
     },
     {
       "rank": 2,
-      "repo": "pingdotgg/t3code",
-      "repo_id": 1153130349,
-      "url": "https://github.com/pingdotgg/t3code",
-      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "language": "TypeScript",
+      "repo": "wrong-nebula/sculta",
+      "repo_id": 1481116531,
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "language": "Rust",
       "topics": [
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "code",
-        "vibe-coding"
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
       ],
-      "yesterday_new_stars": 25,
-      "total_stars": 98022,
-      "readme_url": "https://github.com/pingdotgg/t3code/blob/main/README.md",
-      "ai_confidence": 0.74,
-      "summary_zh": "该项目以 TypeScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括AI 编程与代码理解、大语言模型、智能体与自动化工作流；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
-      "purpose_zh": "t3code 主要围绕「The best way to control Claude Code, Codex and more from any computer or phone」展开，结合 README、topics 和仓库描述来看，可用于AI 编程与代码理解、大语言模型、智能体与自动化工作流相关的开源实践、集成或学习。",
+      "yesterday_new_stars": 42,
+      "total_stars": 23091,
+      "readme_url": "https://github.com/wrong-nebula/sculta/blob/main/README.md",
+      "ai_confidence": 0.7,
+      "summary_zh": "该项目以 Rust 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括知识检索与上下文增强、大语言模型、智能体与自动化工作流、AI 编程与代码理解；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
+      "purpose_zh": "sculta 主要围绕「A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server」展开，结合 README、topics 和仓库描述来看，可用于知识检索与上下文增强、大语言模型、智能体与自动化工作流、AI 编程与代码理解相关的开源实践、集成或学习。",
       "application_scenarios_zh": [
         "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
         "作为智能体工作流的基础组件，连接工具、数据源和业务系统，完成半自动化任务编排。",
-        "作为同类开源方案的调研对象，评估其 README、示例和社区活跃度后决定是否引入。"
+        "用于企业知识库、客服问答或研发资料检索，提升大模型回答的准确性和可追溯性。"
       ],
-      "positioning_zh": "t3code 面向代码理解、审查或研发协作场景，主要能力是「The best way to control Claude Code, Codex and more from any computer or phone」。",
-      "product_view_zh": "从产品/应用角度看，t3code 主要服务研发效率。它把「The best way to control Claude Code, Codex and more from any computer or phone」包装成可试用的开源能力，适合评估代码审查、代码库理解或开发协作流程中的 AI 增益。",
-      "technical_view_zh": "技术选型上，它主要以 TypeScript 实现，可见工程信号包括MCP、CLI、服务端组件。README 和 topics 暗示其核心能力集中在AI 编程与代码理解、大语言模型、智能体与自动化工作流。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 25 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
-      "category_zh": "AI 编程工作流",
-      "highlight_zh": "t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。",
+      "positioning_zh": "sculta 聚焦检索增强与知识上下文构建，主要解决「A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server」。",
+      "product_view_zh": "从产品/应用角度看，sculta 的价值在于提升知识查找和大模型回答的可用性。它适合用于「A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server」这类需要向量检索、召回质量或上下文管理的场景。",
+      "technical_view_zh": "技术选型上，它主要以 Rust 实现，可见工程信号包括MCP、CLI、TypeScript、服务端组件。README 和 topics 暗示其核心能力集中在知识检索与上下文增强、大语言模型、智能体与自动化工作流。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
+      "trend_view_zh": "趋势上，该项目昨日新增 42 stars，反映出：RAG 和向量检索仍是企业落地大模型的基础设施入口。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "category_zh": "Agent 工具",
+      "highlight_zh": "sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。",
       "target_users_zh": [
-        "AI 编程用户",
-        "研发团队",
-        "代码审查/交付负责人"
+        "Agent 开发者",
+        "自动化工作流团队",
+        "AI 工具调研者"
       ],
       "best_use_case_zh": "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
       "not_suitable_zh": "不适合缺少运维、安全和依赖治理能力的团队直接投入生产。",
       "project_tags_zh": [
-        "AI 编程",
-        "开发工具",
-        "工作流",
         "智能体",
-        "大模型"
+        "自动化",
+        "工具调用",
+        "MCP",
+        "RAG"
       ],
       "maturity_score": 4,
       "adoption_difficulty": "高",
@@ -127,6 +127,131 @@
     },
     {
       "rank": 3,
+      "repo": "heygen-com/hyperframes",
+      "repo_id": 1177402105,
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "yesterday_new_stars": 30,
+      "total_stars": 101837,
+      "readme_url": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+      "ai_confidence": 0.74,
+      "summary_zh": "该项目以 TypeScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括AI 编程与代码理解、大语言模型、智能体与自动化工作流、多媒体生成与理解；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
+      "purpose_zh": "hyperframes 主要围绕「Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.」展开，结合 README、topics 和仓库描述来看，可用于AI 编程与代码理解、大语言模型、智能体与自动化工作流、多媒体生成与理解相关的开源实践、集成或学习。",
+      "application_scenarios_zh": [
+        "搭建从选题、脚本、素材、字幕到配音的短视频自动化原型。",
+        "批量生成营销素材、教程视频或产品演示草稿，再由人工做最终审核。",
+        "把多模态生成能力嵌入内容工作流，验证低成本视频生产的可行性。"
+      ],
+      "positioning_zh": "hyperframes 是 AI 视频生产工具，核心目标是「Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.」。",
+      "product_view_zh": "从产品/应用角度看，hyperframes 把脚本、素材、字幕、配音和画面生成串成视频生产流程。它适合内容团队或个人开发者验证低成本视频自动化，而不是只做单点生成。",
+      "technical_view_zh": "技术选型上，它主要以 TypeScript 实现，可见工程信号包括MCP、CLI、API。重点应关注生成链路编排、素材依赖、渲染性能、版权控制和人工审核接口。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
+      "trend_view_zh": "趋势上，该项目昨日新增 30 stars，反映出：内容生产正在从单点生成转向脚本、素材、配音和渲染的端到端工作流。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "category_zh": "AI 视频生产",
+      "highlight_zh": "hyperframes 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。",
+      "target_users_zh": [
+        "内容创作者",
+        "营销/运营团队",
+        "视频自动化开发者"
+      ],
+      "best_use_case_zh": "用 hyperframes 快速搭建从主题、脚本、素材到字幕/配音的自动化视频原型。",
+      "not_suitable_zh": "不适合对成片质量、版权素材和品牌一致性要求很高但没有人工审核的场景。",
+      "project_tags_zh": [
+        "AI 视频",
+        "内容生产",
+        "多模态",
+        "智能体",
+        "AI 编程"
+      ],
+      "maturity_score": 5,
+      "adoption_difficulty": "中",
+      "recommendation_score": 5,
+      "adoption_notes_zh": [
+        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
+        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
+        "接入业务前建议做一次小规模集成测试，验证配置、性能和边界条件。"
+      ]
+    },
+    {
+      "rank": 4,
+      "repo": "Ray-lea/Argus",
+      "repo_id": 1415551131,
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "yesterday_new_stars": 29,
+      "total_stars": 17869,
+      "readme_url": "https://github.com/Ray-lea/Argus/blob/main/README.md",
+      "ai_confidence": 0.59,
+      "summary_zh": "该项目以 Rust 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括智能体与自动化工作流、AI 编程与代码理解、自然语言处理、开发框架与 SDK；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
+      "purpose_zh": "Argus 主要围绕「现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.」展开，结合 README、topics 和仓库描述来看，可用于智能体与自动化工作流、AI 编程与代码理解、自然语言处理、开发框架与 SDK相关的开源实践、集成或学习。",
+      "application_scenarios_zh": [
+        "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
+        "作为智能体工作流的基础组件，连接工具、数据源和业务系统，完成半自动化任务编排。",
+        "辅助产品和设计团队快速生成界面原型、设计系统草案或多版本视觉方案。"
+      ],
+      "positioning_zh": "Argus 是一个智能体/自动化工作流项目，核心目标是「现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.」。",
+      "product_view_zh": "从产品/应用角度看，Argus 更像一个流程中枢：把工具调用、上下文和任务步骤组织起来。如果团队正在把「现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.」落到真实工作流，它可以作为原型底座，用来验证自动化是否能减少人工切换。",
+      "technical_view_zh": "技术选型上，它主要以 Rust 实现，可见工程信号包括MCP、API。README 和 topics 暗示其核心能力集中在智能体与自动化工作流、AI 编程与代码理解、自然语言处理。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
+      "trend_view_zh": "趋势上，该项目昨日新增 29 stars，反映出：智能体正在从演示走向可执行工作流。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "category_zh": "Agent 工具",
+      "highlight_zh": "Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。",
+      "target_users_zh": [
+        "Agent 开发者",
+        "自动化工作流团队",
+        "AI 工具调研者"
+      ],
+      "best_use_case_zh": "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
+      "not_suitable_zh": "不适合在未验证安装成本、许可证和维护活跃度前直接作为核心依赖。",
+      "project_tags_zh": [
+        "智能体",
+        "自动化",
+        "工具调用",
+        "AI 编程",
+        "NLP"
+      ],
+      "maturity_score": 3,
+      "adoption_difficulty": "中",
+      "recommendation_score": 3,
+      "adoption_notes_zh": [
+        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
+        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
+        "接入业务前建议做一次小规模集成测试，验证配置、性能和边界条件。"
+      ]
+    },
+    {
+      "rank": 5,
       "repo": "stablyai/orca",
       "repo_id": 1183888342,
       "url": "https://github.com/stablyai/orca",
@@ -154,8 +279,8 @@
         "worktrees",
         "yc-backed"
       ],
-      "yesterday_new_stars": 25,
-      "total_stars": 177590,
+      "yesterday_new_stars": 26,
+      "total_stars": 179403,
       "readme_url": "https://github.com/stablyai/orca/blob/main/README.md",
       "ai_confidence": 0.67,
       "summary_zh": "该项目以 TypeScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括AI 编程与代码理解、大语言模型、智能体与自动化工作流、知识检索与上下文增强；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
@@ -168,7 +293,7 @@
       "positioning_zh": "orca 面向代码理解、审查或研发协作场景，主要能力是「Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.」。",
       "product_view_zh": "从产品/应用角度看，orca 主要服务研发效率。它把「Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.」包装成可试用的开源能力，适合评估代码审查、代码库理解或开发协作流程中的 AI 增益。",
       "technical_view_zh": "技术选型上，它主要以 TypeScript 实现，可见工程信号包括CLI、API、服务端组件。README 和 topics 暗示其核心能力集中在AI 编程与代码理解、大语言模型、智能体与自动化工作流。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 25 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "trend_view_zh": "趋势上，该项目昨日新增 26 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
       "category_zh": "AI 编程工作流",
       "highlight_zh": "orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。",
       "target_users_zh": [
@@ -195,7 +320,102 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 6,
+      "repo": "chaonengluo1999-prog/mmrt",
+      "repo_id": 1444126358,
+      "url": "https://github.com/chaonengluo1999-prog/mmrt",
+      "description": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+      "language": "Python",
+      "topics": [],
+      "yesterday_new_stars": 25,
+      "total_stars": 2106,
+      "readme_url": "https://github.com/chaonengluo1999-prog/mmrt/blob/master/README.md",
+      "ai_confidence": 0.65,
+      "summary_zh": "该项目以 Python 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括多媒体生成与理解、大语言模型、模型训练与推理、自然语言处理；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
+      "purpose_zh": "mmrt 主要围绕「This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.」展开，结合 README、topics 和仓库描述来看，可用于多媒体生成与理解、大语言模型、模型训练与推理、自然语言处理相关的开源实践、集成或学习。",
+      "application_scenarios_zh": [
+        "搭建内容生产流水线，批量生成或处理营销素材、短视频、语音内容和多模态资产。",
+        "用于模型实验、推理服务验证或内部 AI 平台选型，降低从研究到原型的落地成本。",
+        "辅助产品和设计团队快速生成界面原型、设计系统草案或多版本视觉方案。"
+      ],
+      "positioning_zh": "mmrt 面向图像、音频、视频等多模态内容处理，核心卖点是「This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.」。",
+      "product_view_zh": "从产品/应用角度看，mmrt 的价值在于把「This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.」对应的问题转成可复用工具或参考实现。它适合正在评估多媒体生成与理解、大语言模型、模型训练与推理方案的个人开发者、产品团队或技术团队，用来快速验证场景是否成立。",
+      "technical_view_zh": "技术选型上，它主要以 Python 实现，可见工程信号包括API。README 和 topics 暗示其核心能力集中在多媒体生成与理解、大语言模型、模型训练与推理。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
+      "trend_view_zh": "趋势上，该项目昨日新增 25 stars，反映出：多模态能力正在进入内容生产和素材处理链路。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "category_zh": "多模态生成",
+      "highlight_zh": "mmrt 围绕「This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.」提供 AI 相关开源能力，适合快速评估和原型验证。",
+      "target_users_zh": [
+        "AI 工具调研者",
+        "开发者",
+        "产品/技术团队"
+      ],
+      "best_use_case_zh": "搭建内容生产流水线，批量生成或处理营销素材、短视频、语音内容和多模态资产。",
+      "not_suitable_zh": "不适合在未验证安装成本、许可证和维护活跃度前直接作为核心依赖。",
+      "project_tags_zh": [
+        "多模态",
+        "大模型",
+        "模型推理",
+        "NLP",
+        "开发工具"
+      ],
+      "maturity_score": 2,
+      "adoption_difficulty": "中",
+      "recommendation_score": 2,
+      "adoption_notes_zh": [
+        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
+        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
+        "接入业务前建议做一次小规模集成测试，验证配置、性能和边界条件。"
+      ]
+    },
+    {
+      "rank": 7,
+      "repo": "twobirdsfly/Hentai-Park",
+      "repo_id": 1413906275,
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "topics": [],
+      "yesterday_new_stars": 23,
+      "total_stars": 11475,
+      "readme_url": "https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md",
+      "ai_confidence": 0.62,
+      "summary_zh": "该项目以 TypeScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括开发框架与 SDK、大语言模型；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
+      "purpose_zh": "Hentai-Park 主要围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」展开，结合 README、topics 和仓库描述来看，可用于开发框架与 SDK、大语言模型相关的开源实践、集成或学习。",
+      "application_scenarios_zh": [
+        "作为同类开源方案的调研对象，评估其 README、示例和社区活跃度后决定是否引入。",
+        "基于项目提供的示例搭建内部原型，验证它与现有数据、工具链或业务流程的集成成本。",
+        "跟踪其快速增长背后的功能方向，为产品路线、技术选型或竞品分析提供参考。"
+      ],
+      "positioning_zh": "Hentai-Park 是面向开发者集成的框架/SDK 型项目，提供「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」。",
+      "product_view_zh": "从产品/应用角度看，Hentai-Park 的价值在于把「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」对应的问题转成可复用工具或参考实现。它适合正在评估开发框架与 SDK、大语言模型方案的个人开发者、产品团队或技术团队，用来快速验证场景是否成立。",
+      "technical_view_zh": "技术选型上，它主要以 TypeScript 实现，可见工程信号包括API。README 和 topics 暗示其核心能力集中在开发框架与 SDK、大语言模型。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
+      "trend_view_zh": "趋势上，该项目昨日新增 23 stars，反映出：社区正在关注开发框架与 SDK、大语言模型方向。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "category_zh": "开发框架/SDK",
+      "highlight_zh": "Hentai-Park 围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」提供 AI 相关开源能力，适合快速评估和原型验证。",
+      "target_users_zh": [
+        "AI 工具调研者",
+        "开发者",
+        "产品/技术团队"
+      ],
+      "best_use_case_zh": "作为同类开源方案的调研对象，评估其 README、示例和社区活跃度后决定是否引入。",
+      "not_suitable_zh": "不适合在未验证安装成本、许可证和维护活跃度前直接作为核心依赖。",
+      "project_tags_zh": [
+        "开发工具",
+        "大模型",
+        "TypeScript",
+        "高增长"
+      ],
+      "maturity_score": 3,
+      "adoption_difficulty": "中",
+      "recommendation_score": 3,
+      "adoption_notes_zh": [
+        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
+        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
+        "接入业务前建议做一次小规模集成测试，验证配置、性能和边界条件。"
+      ]
+    },
+    {
+      "rank": 8,
       "repo": "DietrichGebert/ponytail",
       "repo_id": 1266797999,
       "url": "https://github.com/DietrichGebert/ponytail",
@@ -213,10 +433,10 @@
         "prompt-engineering",
         "yagni"
       ],
-      "yesterday_new_stars": 19,
-      "total_stars": 210444,
+      "yesterday_new_stars": 21,
+      "total_stars": 211733,
       "readme_url": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
-      "ai_confidence": 0.79,
+      "ai_confidence": 0.77,
       "summary_zh": "该项目以 JavaScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括AI 编程与代码理解、大语言模型、智能体与自动化工作流、自然语言处理；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
       "purpose_zh": "ponytail 主要围绕「Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.」展开，结合 README、topics 和仓库描述来看，可用于AI 编程与代码理解、大语言模型、智能体与自动化工作流、自然语言处理相关的开源实践、集成或学习。",
       "application_scenarios_zh": [
@@ -227,7 +447,7 @@
       "positioning_zh": "ponytail 面向代码理解、审查或研发协作场景，主要能力是「Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.」。",
       "product_view_zh": "从产品/应用角度看，ponytail 主要服务研发效率。它把「Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.」包装成可试用的开源能力，适合评估代码审查、代码库理解或开发协作流程中的 AI 增益。",
       "technical_view_zh": "技术选型上，它主要以 JavaScript 实现，可见工程信号包括API。README 和 topics 暗示其核心能力集中在AI 编程与代码理解、大语言模型、智能体与自动化工作流。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 19 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "trend_view_zh": "趋势上，该项目昨日新增 21 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
       "category_zh": "AI 编程工作流",
       "highlight_zh": "ponytail 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。",
       "target_users_zh": [
@@ -254,100 +474,47 @@
       ]
     },
     {
-      "rank": 5,
-      "repo": "cloudflare/security-audit-skill",
-      "repo_id": 1273427276,
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
+      "rank": 9,
+      "repo": "magnitudedev/magnitude",
+      "repo_id": 1267145484,
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
       "topics": [],
       "yesterday_new_stars": 18,
-      "total_stars": 86186,
-      "readme_url": "https://github.com/cloudflare/security-audit-skill/blob/main/README.md",
-      "ai_confidence": 0.61,
-      "summary_zh": "该项目以 JavaScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括AI 编程与代码理解、大语言模型、智能体与自动化工作流、模型训练与推理；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
-      "purpose_zh": "security-audit-skill 主要围绕「A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings」展开，结合 README、topics 和仓库描述来看，可用于AI 编程与代码理解、大语言模型、智能体与自动化工作流、模型训练与推理相关的开源实践、集成或学习。",
-      "application_scenarios_zh": [
-        "在授权环境中组织逆向、安全测试、工具路由和知识库沉淀。",
-        "把安全研究流程拆成可复用的 Agent 技能或命令链。",
-        "为安全团队建立可审计的实验流程，降低重复配置工具链的成本。"
-      ],
-      "positioning_zh": "security-audit-skill 面向授权安全研究和工具编排，核心能力是「A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings」。",
-      "product_view_zh": "从产品/应用角度看，security-audit-skill 主要服务研发效率。它把「A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings」包装成可试用的开源能力，适合评估代码审查、代码库理解或开发协作流程中的 AI 增益。",
-      "technical_view_zh": "技术选型上，它主要以 JavaScript 实现，当前可见的工程信号主要来自 README、topics 和仓库语言。重点应关注授权边界、命令执行隔离、日志审计和工具链可控性。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 18 stars，反映出：安全工具也在尝试用 Agent 化方式组织工具链、知识库和重复性分析流程。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
-      "category_zh": "安全研究",
-      "highlight_zh": "security-audit-skill 把安全研究工具链和知识库组织成 Agent 可调用的工作流。",
-      "target_users_zh": [
-        "安全研究员",
-        "授权渗透测试团队",
-        "安全工具开发者"
-      ],
-      "best_use_case_zh": "在授权环境中组织逆向、安全测试和工具路由流程。",
-      "not_suitable_zh": "不适合未授权测试、灰色用途或缺少审计边界的生产环境。",
-      "project_tags_zh": [
-        "安全研究",
-        "工具链",
-        "Agent",
-        "AI 编程",
-        "大模型"
-      ],
-      "maturity_score": 4,
-      "adoption_difficulty": "高",
-      "recommendation_score": 4,
-      "adoption_notes_zh": [
-        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
-        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
-        "涉及自托管或服务端部署时，优先评估数据安全、运维成本和可观测性。"
-      ]
-    },
-    {
-      "rank": 6,
-      "repo": "hindsightai/hindsight",
-      "repo_id": 1086419061,
-      "url": "https://github.com/hindsightai/hindsight",
-      "description": "Hindsight: Agent Memory That Learns",
-      "language": "Python",
-      "topics": [
-        "agentic-ai",
-        "agents",
-        "ai-memory",
-        "memory"
-      ],
-      "yesterday_new_stars": 16,
-      "total_stars": 71974,
-      "readme_url": "https://github.com/hindsightai/hindsight/blob/main/README.md",
-      "ai_confidence": 0.8,
-      "summary_zh": "该项目以 Python 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括知识检索与上下文增强、大语言模型、智能体与自动化工作流、AI 编程与代码理解；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
-      "purpose_zh": "hindsight 主要围绕「Hindsight: Agent Memory That Learns」展开，结合 README、topics 和仓库描述来看，可用于知识检索与上下文增强、大语言模型、智能体与自动化工作流、AI 编程与代码理解相关的开源实践、集成或学习。",
+      "total_stars": 18912,
+      "readme_url": "https://github.com/magnitudedev/magnitude/blob/main/README.md",
+      "ai_confidence": 0.64,
+      "summary_zh": "该项目以 Rust 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括AI 编程与代码理解、大语言模型、智能体与自动化工作流、知识检索与上下文增强；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
+      "purpose_zh": "magnitude 主要围绕「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」展开，结合 README、topics 和仓库描述来看，可用于AI 编程与代码理解、大语言模型、智能体与自动化工作流、知识检索与上下文增强相关的开源实践、集成或学习。",
       "application_scenarios_zh": [
         "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
         "作为智能体工作流的基础组件，连接工具、数据源和业务系统，完成半自动化任务编排。",
         "用于企业知识库、客服问答或研发资料检索，提升大模型回答的准确性和可追溯性。"
       ],
-      "positioning_zh": "hindsight 聚焦大模型上下文管理，主要解决「Hindsight: Agent Memory That Learns」。",
-      "product_view_zh": "从产品/应用角度看，hindsight 解决的是大模型上下文太长、成本太高和信息噪音过多的问题。它适合 Agent、RAG 和日志分析场景中做输入压缩与上下文治理。",
-      "technical_view_zh": "技术选型上，它主要以 Python 实现，可见工程信号包括Docker、MCP、CLI、API。README 和 topics 暗示其核心能力集中在知识检索与上下文增强、大语言模型、智能体与自动化工作流。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 16 stars，反映出：RAG 和向量检索仍是企业落地大模型的基础设施入口。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
-      "category_zh": "上下文管理",
-      "highlight_zh": "hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。",
+      "positioning_zh": "magnitude 面向代码理解、审查或研发协作场景，主要能力是「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」。",
+      "product_view_zh": "从产品/应用角度看，magnitude 主要服务研发效率。它把「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」包装成可试用的开源能力，适合评估代码审查、代码库理解或开发协作流程中的 AI 增益。",
+      "technical_view_zh": "技术选型上，它主要以 Rust 实现，可见工程信号包括Docker、CLI、API、服务端组件。README 和 topics 暗示其核心能力集中在AI 编程与代码理解、大语言模型、智能体与自动化工作流。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
+      "trend_view_zh": "趋势上，该项目昨日新增 18 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "category_zh": "模型训练/推理",
+      "highlight_zh": "magnitude 围绕「Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.」提供 AI 相关开源能力，适合快速评估和原型验证。",
       "target_users_zh": [
-        "Agent 开发者",
-        "RAG 工程师",
-        "关注 token 成本的团队"
+        "AI 工具调研者",
+        "开发者",
+        "产品/技术团队"
       ],
-      "best_use_case_zh": "在 Agent 或 RAG 工作流中压缩长日志、工具输出和检索片段。",
+      "best_use_case_zh": "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
       "not_suitable_zh": "不适合缺少运维、安全和依赖治理能力的团队直接投入生产。",
       "project_tags_zh": [
-        "上下文管理",
-        "Agent",
-        "Token 优化",
+        "AI 编程",
+        "大模型",
         "智能体",
-        "RAG"
+        "RAG",
+        "模型推理"
       ],
-      "maturity_score": 4,
+      "maturity_score": 3,
       "adoption_difficulty": "高",
-      "recommendation_score": 4,
+      "recommendation_score": 3,
       "adoption_notes_zh": [
         "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
         "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
@@ -355,110 +522,7 @@
       ]
     },
     {
-      "rank": 7,
-      "repo": "Ray-lea/Argus",
-      "repo_id": 1415551131,
-      "url": "https://github.com/Ray-lea/Argus",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "language": "Rust",
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "yesterday_new_stars": 16,
-      "total_stars": 15906,
-      "readme_url": "https://github.com/Ray-lea/Argus/blob/main/README.md",
-      "ai_confidence": 0.59,
-      "summary_zh": "该项目以 Rust 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括智能体与自动化工作流、AI 编程与代码理解、自然语言处理、开发框架与 SDK；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
-      "purpose_zh": "Argus 主要围绕「现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.」展开，结合 README、topics 和仓库描述来看，可用于智能体与自动化工作流、AI 编程与代码理解、自然语言处理、开发框架与 SDK相关的开源实践、集成或学习。",
-      "application_scenarios_zh": [
-        "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
-        "作为智能体工作流的基础组件，连接工具、数据源和业务系统，完成半自动化任务编排。",
-        "辅助产品和设计团队快速生成界面原型、设计系统草案或多版本视觉方案。"
-      ],
-      "positioning_zh": "Argus 是一个智能体/自动化工作流项目，核心目标是「现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.」。",
-      "product_view_zh": "从产品/应用角度看，Argus 更像一个流程中枢：把工具调用、上下文和任务步骤组织起来。如果团队正在把「现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.」落到真实工作流，它可以作为原型底座，用来验证自动化是否能减少人工切换。",
-      "technical_view_zh": "技术选型上，它主要以 Rust 实现，可见工程信号包括MCP、API。README 和 topics 暗示其核心能力集中在智能体与自动化工作流、AI 编程与代码理解、自然语言处理。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 16 stars，反映出：智能体正在从演示走向可执行工作流。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
-      "category_zh": "Agent 工具",
-      "highlight_zh": "Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。",
-      "target_users_zh": [
-        "Agent 开发者",
-        "自动化工作流团队",
-        "AI 工具调研者"
-      ],
-      "best_use_case_zh": "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
-      "not_suitable_zh": "不适合在未验证安装成本、许可证和维护活跃度前直接作为核心依赖。",
-      "project_tags_zh": [
-        "智能体",
-        "自动化",
-        "工具调用",
-        "AI 编程",
-        "NLP"
-      ],
-      "maturity_score": 3,
-      "adoption_difficulty": "中",
-      "recommendation_score": 3,
-      "adoption_notes_zh": [
-        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
-        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
-        "接入业务前建议做一次小规模集成测试，验证配置、性能和边界条件。"
-      ]
-    },
-    {
-      "rank": 8,
-      "repo": "twobirdsfly/Hentai-Park",
-      "repo_id": 1413906275,
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "topics": [],
-      "yesterday_new_stars": 16,
-      "total_stars": 9696,
-      "readme_url": "https://github.com/twobirdsfly/Hentai-Park/blob/main/README.md",
-      "ai_confidence": 0.62,
-      "summary_zh": "该项目以 TypeScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括开发框架与 SDK、大语言模型；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
-      "purpose_zh": "Hentai-Park 主要围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」展开，结合 README、topics 和仓库描述来看，可用于开发框架与 SDK、大语言模型相关的开源实践、集成或学习。",
-      "application_scenarios_zh": [
-        "作为同类开源方案的调研对象，评估其 README、示例和社区活跃度后决定是否引入。",
-        "基于项目提供的示例搭建内部原型，验证它与现有数据、工具链或业务流程的集成成本。",
-        "跟踪其快速增长背后的功能方向，为产品路线、技术选型或竞品分析提供参考。"
-      ],
-      "positioning_zh": "Hentai-Park 是面向开发者集成的框架/SDK 型项目，提供「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」。",
-      "product_view_zh": "从产品/应用角度看，Hentai-Park 的价值在于把「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」对应的问题转成可复用工具或参考实现。它适合正在评估开发框架与 SDK、大语言模型方案的个人开发者、产品团队或技术团队，用来快速验证场景是否成立。",
-      "technical_view_zh": "技术选型上，它主要以 TypeScript 实现，可见工程信号包括API。README 和 topics 暗示其核心能力集中在开发框架与 SDK、大语言模型。当前接入难度评估为「中」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 16 stars，反映出：社区正在关注开发框架与 SDK、大语言模型方向。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
-      "category_zh": "开发框架/SDK",
-      "highlight_zh": "Hentai-Park 围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」提供 AI 相关开源能力，适合快速评估和原型验证。",
-      "target_users_zh": [
-        "AI 工具调研者",
-        "开发者",
-        "产品/技术团队"
-      ],
-      "best_use_case_zh": "作为同类开源方案的调研对象，评估其 README、示例和社区活跃度后决定是否引入。",
-      "not_suitable_zh": "不适合在未验证安装成本、许可证和维护活跃度前直接作为核心依赖。",
-      "project_tags_zh": [
-        "开发工具",
-        "大模型",
-        "TypeScript",
-        "高增长"
-      ],
-      "maturity_score": 3,
-      "adoption_difficulty": "中",
-      "recommendation_score": 3,
-      "adoption_notes_zh": [
-        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
-        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
-        "接入业务前建议做一次小规模集成测试，验证配置、性能和边界条件。"
-      ]
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "repo": "mksglu/context-mode",
       "repo_id": 1164477708,
       "url": "https://github.com/mksglu/context-mode",
@@ -486,8 +550,8 @@
         "skills",
         "zed-extension"
       ],
-      "yesterday_new_stars": 14,
-      "total_stars": 37793,
+      "yesterday_new_stars": 16,
+      "total_stars": 38840,
       "readme_url": "https://github.com/mksglu/context-mode/blob/main/README.md",
       "ai_confidence": 0.62,
       "summary_zh": "该项目以 JavaScript 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括AI 编程与代码理解、大语言模型、智能体与自动化工作流、知识检索与上下文增强；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
@@ -500,7 +564,7 @@
       "positioning_zh": "context-mode 面向代码理解、审查或研发协作场景，主要能力是「Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi,…」。",
       "product_view_zh": "从产品/应用角度看，context-mode 主要服务研发效率。它把「Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi,…」包装成可试用的开源能力，适合评估代码审查、代码库理解或开发协作流程中的 AI 增益。",
       "technical_view_zh": "技术选型上，它主要以 JavaScript 实现，可见工程信号包括MCP、CLI、API、服务端组件。README 和 topics 暗示其核心能力集中在AI 编程与代码理解、大语言模型、智能体与自动化工作流。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 14 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
+      "trend_view_zh": "趋势上，该项目昨日新增 16 stars，反映出：AI 编程工具正在从补全走向代码库级理解和审查。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
       "category_zh": "AI 编程工作流",
       "highlight_zh": "context-mode 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。",
       "target_users_zh": [
@@ -520,68 +584,6 @@
       "maturity_score": 4,
       "adoption_difficulty": "高",
       "recommendation_score": 4,
-      "adoption_notes_zh": [
-        "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
-        "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
-        "涉及自托管或服务端部署时，优先评估数据安全、运维成本和可观测性。"
-      ]
-    },
-    {
-      "rank": 10,
-      "repo": "51bodila/all-uncensored-ai",
-      "repo_id": 1491559010,
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "language": "Python",
-      "topics": [
-        "abliterated",
-        "cli",
-        "gguf",
-        "llm",
-        "local-ai",
-        "local-llm",
-        "offline-ai",
-        "ollama",
-        "privacy",
-        "python",
-        "self-hosted",
-        "uncensored",
-        "uncensored-ai"
-      ],
-      "yesterday_new_stars": 13,
-      "total_stars": 5699,
-      "readme_url": "https://github.com/51bodila/all-uncensored-ai/blob/main/README.md",
-      "ai_confidence": 0.74,
-      "summary_zh": "该项目以 Python 为主要语言，近期新增 stars 较快。综合 README、topics 和仓库描述可见的核心信号包括智能体与自动化工作流、大语言模型、知识检索与上下文增强、AI 编程与代码理解；建议结合原始 README、依赖条件、许可证和 issue 活跃度判断生产可用性。",
-      "purpose_zh": "all-uncensored-ai 主要围绕「Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.」展开，结合 README、topics 和仓库描述来看，可用于智能体与自动化工作流、大语言模型、知识检索与上下文增强、AI 编程与代码理解相关的开源实践、集成或学习。",
-      "application_scenarios_zh": [
-        "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
-        "作为智能体工作流的基础组件，连接工具、数据源和业务系统，完成半自动化任务编排。",
-        "用于企业知识库、客服问答或研发资料检索，提升大模型回答的准确性和可追溯性。"
-      ],
-      "positioning_zh": "all-uncensored-ai 是一个智能体/自动化工作流项目，核心目标是「Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.」。",
-      "product_view_zh": "从产品/应用角度看，all-uncensored-ai 更像一个流程中枢：把工具调用、上下文和任务步骤组织起来。如果团队正在把「Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.」落到真实工作流，它可以作为原型底座，用来验证自动化是否能减少人工切换。",
-      "technical_view_zh": "技术选型上，它主要以 Python 实现，可见工程信号包括CLI、API、服务端组件。README 和 topics 暗示其核心能力集中在智能体与自动化工作流、大语言模型、知识检索与上下文增强。当前接入难度评估为「高」，建议先检查安装方式、依赖服务、示例完整度和许可证。",
-      "trend_view_zh": "趋势上，该项目昨日新增 13 stars，反映出：智能体正在从演示走向可执行工作流。如果后续 issue、release 和文档继续活跃，它可能成为同类方案选型时值得跟踪的候选。",
-      "category_zh": "模型训练/推理",
-      "highlight_zh": "all-uncensored-ai 围绕「Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.」提供 AI 相关开源能力，适合快速评估和原型验证。",
-      "target_users_zh": [
-        "AI 工具调研者",
-        "开发者",
-        "产品/技术团队"
-      ],
-      "best_use_case_zh": "接入团队研发流程，辅助代码库理解、重构评估、文档生成或 AI 编程助手的上下文构建。",
-      "not_suitable_zh": "不适合缺少运维、安全和依赖治理能力的团队直接投入生产。",
-      "project_tags_zh": [
-        "大模型",
-        "智能体",
-        "RAG",
-        "AI 编程",
-        "多模态"
-      ],
-      "maturity_score": 3,
-      "adoption_difficulty": "高",
-      "recommendation_score": 3,
       "adoption_notes_zh": [
         "先用 README 示例搭建最小原型，确认核心能力是否符合预期。",
         "检查许可证、release 节奏、issue 响应和关键依赖，避免只被短期热度影响。",
