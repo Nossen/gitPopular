@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-14 (Asia/Shanghai)
+## 最新榜单：2026-12-15 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [rokartur/rscode](https://github.com/rokartur/rscode) | rscode 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 34 | 8,294 | Rust | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★☆☆ | 中 |
-| 2 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | Hentai-Park 围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 34 | 14,866 | TypeScript | `开发工具` `大模型` `TypeScript` `高增长` | ★★★☆☆ | 中 |
-| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 31 | 54,078 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 中 |
-| 4 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 31 | 26,091 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★★☆ | 高 |
-| 5 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f-ck_data_brokers 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 20 | 7,846 | Python | `智能体` `自动化` `工具调用` `MCP` `AI 编程` | ★★★☆☆ | 高 |
-| 6 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 20 | 182,822 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 7 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | ponytail 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 17 | 213,152 | JavaScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★★ | 中 |
-| 8 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Strata 围绕「Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 16 | 63,486 | C++ | `模型推理` `大模型` `智能体` `RAG` `AI 编程` | ★★★★☆ | 高 |
-| 9 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 100,610 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★★ | 高 |
-| 10 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | context-mode 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 12 | 40,273 | JavaScript | `AI 编程` `开发工具` `工作流` `MCP` `大模型` | ★★★★☆ | 高 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 24 | 5,462 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★☆☆ | 高 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 22 | 185,758 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | hyperframes 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 19 | 106,473 | TypeScript | `AI 视频` `内容生产` `多模态` `智能体` `AI 编程` | ★★★★★ | 中 |
+| 4 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | Hentai-Park 围绕「跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, r…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 17,226 | TypeScript | `开发工具` `大模型` `TypeScript` `高增长` | ★★★☆☆ | 中 |
+| 5 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 56,611 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 中 |
+| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 16 | 28,112 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★★☆ | 高 |
+| 7 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 348,125 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
+| 8 | [rokartur/rscode](https://github.com/rokartur/rscode) | rscode 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 10,658 | Rust | `AI 编程` `开发工具` `工作流` `智能体` `RAG` | ★★★☆☆ | 中 |
+| 9 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 13 | 15,674 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★☆☆ | 高 |
+| 10 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 12 | 500,439 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-14.json](data/2026-12-14.json)
-- Markdown 归档：[reports/2026-12-14.md](reports/2026-12-14.md)
+- JSON 数据：[data/2026-12-15.json](data/2026-12-15.json)
+- Markdown 归档：[reports/2026-12-15.md](reports/2026-12-15.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
