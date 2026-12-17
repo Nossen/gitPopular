@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-16 (Asia/Shanghai)
+## 最新榜单：2026-12-17 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 117 | 15,691 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
-| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 34 | 58,781 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 中 |
-| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | hyperframes 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 26 | 108,112 | TypeScript | `AI 视频` `内容生产` `多模态` `智能体` `AI 编程` | ★★★★★ | 中 |
-| 4 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 24 | 188,236 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 5 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 23 | 29,591 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★★☆ | 高 |
-| 6 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 16 | 43,667 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 7 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 349,259 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
-| 8 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 22,680 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
-| 9 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 14 | 17,428 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★☆☆ | 高 |
-| 10 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f-ck_data_brokers 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 9,907 | Python | `智能体` `自动化` `工具调用` `MCP` `AI 编程` | ★★★☆☆ | 高 |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 61 | 24,714 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
+| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 28 | 61,361 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 中 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 22 | 191,548 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 4 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | humanoit 围绕「Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 19 | 1,485 | JavaScript | `AI 编程` `智能体` `多模态` `模型推理` `开发工具` | ★★☆☆☆ | 中 |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | hyperframes 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 18 | 109,540 | TypeScript | `AI 视频` `内容生产` `多模态` `智能体` `AI 编程` | ★★★★★ | 中 |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 15 | 18,923 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★☆☆ | 高 |
+| 7 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | opensky 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 15 | 4,558 | JavaScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 高 |
+| 8 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 13 | 350,631 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
+| 9 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | sculta 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 13 | 31,111 | Rust | `智能体` `自动化` `工具调用` `MCP` `RAG` | ★★★★☆ | 高 |
+| 10 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | siri-llm 围绕「Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型」提供 AI 相关开源能力，适合快速评估和原型验证。 | 12 | 1,436 | JavaScript | `大模型` `多模态` `JavaScript` `高增长` | ★★☆☆☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-16.json](data/2026-12-16.json)
-- Markdown 归档：[reports/2026-12-16.md](reports/2026-12-16.md)
+- JSON 数据：[data/2026-12-17.json](data/2026-12-17.json)
+- Markdown 归档：[reports/2026-12-17.md](reports/2026-12-17.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
