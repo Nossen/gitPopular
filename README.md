@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-18 (Asia/Shanghai)
+## 最新榜单：2026-12-19 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 48 | 29,851 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 30 | 194,159 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 27 | 63,380 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
-| 4 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 14 | 503,815 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 中 |
-| 5 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 14 | 25,900 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
-| 6 | [zlab-princeton-internal/writing-guide](https://github.com/zlab-princeton-internal/writing-guide) | writing-guide 把 AI 工程知识组织成可跟练路径，适合系统学习和团队培训。 | 14 | 2,328 | 未知 | `AI 教程` `学习路径` `工程实践` `大模型` `智能体` | ★★☆☆☆ | 低 |
-| 7 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 13 | 45,944 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 8 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | DeskDive 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 13 | 3,077 | Rust | `AI 编程` `开发工具` `工作流` `MCP` `大模型` | ★★★☆☆ | 高 |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 13 | 351,846 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
-| 10 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | opensky 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 5,546 | JavaScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 高 |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | rattle 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 179 | 18,894 | Rust | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
+| 2 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 40 | 33,199 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
+| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | NoModem 围绕「LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell s…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 32 | 4,528 | C | `开发工具` `智能体` `AI 编程` `C` `高增长` | ★★★☆☆ | 高 |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 24 | 352,837 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
+| 5 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 21 | 196,287 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 6 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | OpenHack 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 20 | 2,062 | TypeScript | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★☆☆☆ | 高 |
+| 7 | [PopostAI/popost](https://github.com/PopostAI/popost) | popost 聚焦视觉识别/OCR 能力，适合把图片或文档中的信息转成可处理文本。 | 20 | 5,945 | TypeScript | `OCR` `视觉 AI` `多模态` `智能体` `AI 编程` | ★★★☆☆ | 中 |
+| 8 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 20 | 27,362 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
+| 9 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | humanoit 围绕「Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 3,834 | JavaScript | `AI 编程` `智能体` `多模态` `模型推理` `开发工具` | ★★★☆☆ | 中 |
+| 10 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 18 | 65,282 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-18.json](data/2026-12-18.json)
-- Markdown 归档：[reports/2026-12-18.md](reports/2026-12-18.md)
+- JSON 数据：[data/2026-12-19.json](data/2026-12-19.json)
+- Markdown 归档：[reports/2026-12-19.md](reports/2026-12-19.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
