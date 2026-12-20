@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-19 (Asia/Shanghai)
+## 最新榜单：2026-12-20 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | rattle 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 179 | 18,894 | Rust | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
-| 2 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 40 | 33,199 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
-| 3 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | NoModem 围绕「LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell s…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 32 | 4,528 | C | `开发工具` `智能体` `AI 编程` `C` `高增长` | ★★★☆☆ | 高 |
-| 4 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 24 | 352,837 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
-| 5 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 21 | 196,287 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 6 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | OpenHack 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 20 | 2,062 | TypeScript | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★☆☆☆ | 高 |
-| 7 | [PopostAI/popost](https://github.com/PopostAI/popost) | popost 聚焦视觉识别/OCR 能力，适合把图片或文档中的信息转成可处理文本。 | 20 | 5,945 | TypeScript | `OCR` `视觉 AI` `多模态` `智能体` `AI 编程` | ★★★☆☆ | 中 |
-| 8 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 20 | 27,362 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
-| 9 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | humanoit 围绕「Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 3,834 | JavaScript | `AI 编程` `智能体` `多模态` `模型推理` `开发工具` | ★★★☆☆ | 中 |
-| 10 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 18 | 65,282 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | mitnc 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 126 | 10,501 | 未知 | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
+| 2 | [anthropics/rattle](https://github.com/anthropics/rattle) | rattle 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 79 | 24,750 | Rust | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
+| 3 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 34 | 35,670 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
+| 4 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | NoModem 围绕「LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell s…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 33 | 7,167 | C | `开发工具` `智能体` `AI 编程` `C` `高增长` | ★★★☆☆ | 高 |
+| 5 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 27 | 67,061 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 6 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 23 | 198,508 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 7 | [emberian/swarmholler](https://github.com/emberian/swarmholler) | swarmholler 围绕「Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 1,881 | Python | `开发工具` `Python` `高增长` | ★★☆☆☆ | 高 |
+| 8 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | bob 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 17 | 2,222 | Python | `智能体` `自动化` `工具调用` `MCP` `AI 编程` | ★★☆☆☆ | 高 |
+| 9 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio 围绕「VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 17 | 131,090 | Python | `AI 编程` `智能体` `多模态` `模型推理` `开发工具` | ★★★★★ | 中 |
+| 10 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 17 | 28,881 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-19.json](data/2026-12-19.json)
-- Markdown 归档：[reports/2026-12-19.md](reports/2026-12-19.md)
+- JSON 数据：[data/2026-12-20.json](data/2026-12-20.json)
+- Markdown 归档：[reports/2026-12-20.md](reports/2026-12-20.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
