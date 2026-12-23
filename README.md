@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-22 (Asia/Shanghai)
+## 最新榜单：2026-12-23 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 34 | 204,466 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 2 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | mitnc 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 22 | 21,568 | 未知 | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
-| 3 | [anthropics/rattle](https://github.com/anthropics/rattle) | rattle 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 21 | 31,204 | Rust | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★★☆ | 高 |
-| 4 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | cinetic 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 21 | 10,134 | TypeScript | `AI 视频` `内容生产` `多模态` `AI 编程` `大模型` | ★★★☆☆ | 中 |
-| 5 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 20 | 39,833 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
-| 6 | [21ar/open-ui](https://github.com/21ar/open-ui) | open-ui 围绕「[![Open UI · 500+ apps](design/cover.svg)](https://openui.ar9999.chatgpt.site/)」提供 AI 相关开源能力，适合快速评估和原型验证。 | 17 | 2,089 | Swift | `智能体` `多模态` `开发工具` `AI 设计` `Swift` | ★★☆☆☆ | 中 |
-| 7 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NOCA 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 16 | 7,953 | Python | `智能体` `自动化` `工具调用` `大模型` `AI 编程` | ★★★☆☆ | 中 |
-| 8 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 15 | 49,551 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 9 | [google/GNM](https://github.com/google/GNM) | GNM 围绕「An open ecosystem of parametric human models and perception stacks, starting with GNM Head.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 13 | 7,987 | Python | `AI 编程` `多模态` `模型推理` `视觉 AI` `开发工具` | ★★★☆☆ | 中 |
-| 10 | [Moh4696/300-free-resource-websites](https://github.com/Moh4696/300-free-resource-websites) | 300-free-resource-websites 把多格式文件转成 Markdown/文本，方便接入 LLM、RAG 和资料分析流程。 | 12 | 1,833 | HTML | `文档转换` `RAG` `知识库` `多模态` `AI 编程` | ★★☆☆☆ | 中 |
+| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NOCA 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 18 | 10,624 | Python | `智能体` `自动化` `工具调用` `大模型` `AI 编程` | ★★★☆☆ | 中 |
+| 2 | [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | WinRust 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 16 | 10,374 | Rust | `智能体` `自动化` `工具调用` `RAG` `AI 编程` | ★★★☆☆ | 中 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 207,340 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 4 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 34,244 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
+| 5 | [21ar/open-ui](https://github.com/21ar/open-ui) | open-ui 围绕「A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 11 | 3,367 | Python | `智能体` `多模态` `开发工具` `AI 设计` `Python` | ★★★☆☆ | 中 |
+| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Vibe-Trading 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 11 | 42,981 | Python | `金融分析` `投研` `自动化` `智能体` `大模型` | ★★★★☆ | 高 |
+| 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 109,579 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★★ | 高 |
+| 8 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 10 | 41,344 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
+| 9 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | reverse-api-engineer 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 9 | 8,367 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★☆☆ | 高 |
+| 10 | [Moh4696/300-free-resource-websites](https://github.com/Moh4696/300-free-resource-websites) | 300-free-resource-websites 把多格式文件转成 Markdown/文本，方便接入 LLM、RAG 和资料分析流程。 | 9 | 2,745 | HTML | `文档转换` `RAG` `知识库` `多模态` `AI 编程` | ★★☆☆☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-22.json](data/2026-12-22.json)
-- Markdown 归档：[reports/2026-12-22.md](reports/2026-12-22.md)
+- JSON 数据：[data/2026-12-23.json](data/2026-12-23.json)
+- Markdown 归档：[reports/2026-12-23.md](reports/2026-12-23.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
