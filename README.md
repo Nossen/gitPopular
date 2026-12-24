@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-23 (Asia/Shanghai)
+## 最新榜单：2026-12-24 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | NOCA 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 18 | 10,624 | Python | `智能体` `自动化` `工具调用` `大模型` `AI 编程` | ★★★☆☆ | 中 |
-| 2 | [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | WinRust 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 16 | 10,374 | Rust | `智能体` `自动化` `工具调用` `RAG` `AI 编程` | ★★★☆☆ | 中 |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 207,340 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 4 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 34,244 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
-| 5 | [21ar/open-ui](https://github.com/21ar/open-ui) | open-ui 围绕「A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 11 | 3,367 | Python | `智能体` `多模态` `开发工具` `AI 设计` `Python` | ★★★☆☆ | 中 |
-| 6 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Vibe-Trading 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 11 | 42,981 | Python | `金融分析` `投研` `自动化` `智能体` `大模型` | ★★★★☆ | 高 |
-| 7 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | t3code 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 109,579 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★★ | 高 |
-| 8 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 10 | 41,344 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 高 |
-| 9 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | reverse-api-engineer 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 9 | 8,367 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★☆☆ | 高 |
-| 10 | [Moh4696/300-free-resource-websites](https://github.com/Moh4696/300-free-resource-websites) | 300-free-resource-websites 把多格式文件转成 Markdown/文本，方便接入 LLM、RAG 和资料分析流程。 | 9 | 2,745 | HTML | `文档转换` `RAG` `知识库` `多模态` `AI 编程` | ★★☆☆☆ | 中 |
+| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 32 | 74,968 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 28 | 210,278 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 3 | [localtonet/elio](https://github.com/localtonet/elio) | elio 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 21 | 2,517 | C# | `AI 编程` `开发工具` `工作流` `智能体` `C#` | ★★☆☆☆ | 高 |
+| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE-Music-V1-Flash 围绕「ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 8,001 | Python | `多模态` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 中 |
+| 5 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | ZDTaichu5.1-4B 围绕「ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 2,522 | Python | `多模态` `大模型` `智能体` `RAG` `AI 编程` | ★★☆☆☆ | 中 |
+| 6 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | cinetic 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 15 | 12,175 | TypeScript | `AI 视频` `内容生产` `多模态` `AI 编程` `大模型` | ★★★☆☆ | 中 |
+| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | uncensored-ai-photo-video-generators 围绕「Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com」提供 AI 相关开源能力，适合快速评估和原型验证。 | 13 | 1,741 | 未知 | `多模态` `NLP` `高增长` | ★★☆☆☆ | 低 |
+| 8 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | codex-jailbreak 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 13 | 1,546 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★☆☆☆ | 中 |
+| 9 | [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | WinRust 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 12,810 | Rust | `智能体` `自动化` `工具调用` `RAG` `AI 编程` | ★★★☆☆ | 中 |
+| 10 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 35,875 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-23.json](data/2026-12-23.json)
-- Markdown 归档：[reports/2026-12-23.md](reports/2026-12-23.md)
+- JSON 数据：[data/2026-12-24.json](data/2026-12-24.json)
+- Markdown 归档：[reports/2026-12-24.md](reports/2026-12-24.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
