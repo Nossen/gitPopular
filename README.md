@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-24 (Asia/Shanghai)
+## 最新榜单：2026-12-25 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 32 | 74,968 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
-| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 28 | 210,278 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 3 | [localtonet/elio](https://github.com/localtonet/elio) | elio 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 21 | 2,517 | C# | `AI 编程` `开发工具` `工作流` `智能体` `C#` | ★★☆☆☆ | 高 |
-| 4 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | ACE-Music-V1-Flash 围绕「ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 8,001 | Python | `多模态` `大模型` `智能体` `RAG` `模型推理` | ★★★☆☆ | 中 |
-| 5 | [Taichu-AI/ZDTaichu5.1-4B](https://github.com/Taichu-AI/ZDTaichu5.1-4B) | ZDTaichu5.1-4B 围绕「ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action」提供 AI 相关开源能力，适合快速评估和原型验证。 | 18 | 2,522 | Python | `多模态` `大模型` `智能体` `RAG` `AI 编程` | ★★☆☆☆ | 中 |
-| 6 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | cinetic 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 15 | 12,175 | TypeScript | `AI 视频` `内容生产` `多模态` `AI 编程` `大模型` | ★★★☆☆ | 中 |
-| 7 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | uncensored-ai-photo-video-generators 围绕「Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com」提供 AI 相关开源能力，适合快速评估和原型验证。 | 13 | 1,741 | 未知 | `多模态` `NLP` `高增长` | ★★☆☆☆ | 低 |
-| 8 | [vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak) | codex-jailbreak 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 13 | 1,546 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★☆☆☆ | 中 |
-| 9 | [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | WinRust 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 12,810 | Rust | `智能体` `自动化` `工具调用` `RAG` `AI 编程` | ★★★☆☆ | 中 |
-| 10 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 12 | 35,875 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
+| 1 | [yetone/alma](https://github.com/yetone/alma) | alma 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 35 | 4,417 | Go | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★☆☆ | 高 |
+| 2 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 25 | 212,996 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 3 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 14 | 77,156 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 4 | [HuhDept/WinRust](https://github.com/HuhDept/WinRust) | WinRust 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 13 | 14,401 | Rust | `智能体` `自动化` `工具调用` `RAG` `AI 编程` | ★★★☆☆ | 中 |
+| 5 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | paywall-expert 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 11 | 1,185 | Python | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★☆☆☆ | 中 |
+| 6 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | Argus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 11 | 37,076 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `NLP` | ★★★★☆ | 中 |
+| 7 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | ECC 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 9 | 328,641 | JavaScript | `安全研究` `工具链` `Agent` `智能体` `AI 编程` | ★★★★★ | 中 |
+| 8 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | future-agi 聚焦视觉识别/OCR 能力，适合把图片或文档中的信息转成可处理文本。 | 9 | 5,651 | Python | `OCR` `视觉 AI` `多模态` `智能体` `RAG` | ★★★☆☆ | 高 |
+| 9 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | ui-ux-pro-max-skill 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 9 | 171,379 | Python | `前端生成` `网站复刻` `AI 编程` `大模型` `NLP` | ★★★★★ | 中 |
+| 10 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | freefall 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 9 | 43,457 | Python | `智能体` `自动化` `工具调用` `大模型` `MCP` | ★★★★☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-24.json](data/2026-12-24.json)
-- Markdown 归档：[reports/2026-12-24.md](reports/2026-12-24.md)
+- JSON 数据：[data/2026-12-25.json](data/2026-12-25.json)
+- Markdown 归档：[reports/2026-12-25.md](reports/2026-12-25.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
