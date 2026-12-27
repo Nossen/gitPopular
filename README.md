@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-26 (Asia/Shanghai)
+## 最新榜单：2026-12-27 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | smooth 围绕「A bar, home panel, Start and window switcher for Windows 11, written in Rust」提供 AI 相关开源能力，适合快速评估和原型验证。 | 26 | 5,626 | Rust | `大模型` `智能体` `RAG` `AI 编程` `NLP` | ★★★☆☆ | 中 |
-| 2 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 20 | 79,715 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
-| 3 | [yetone/alma](https://github.com/yetone/alma) | alma 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 6,080 | Go | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★☆☆ | 高 |
-| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | openui 围绕「The Open Standard for Generative UI」提供 AI 相关开源能力，适合快速评估和原型验证。 | 14 | 26,616 | TypeScript | `智能体` `大模型` `模型推理` `NLP` `开发工具` | ★★★★☆ | 高 |
-| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 13 | 53,580 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 6 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | cinetic 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 13 | 13,556 | TypeScript | `AI 视频` `内容生产` `多模态` `AI 编程` `大模型` | ★★★☆☆ | 中 |
-| 7 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 12 | 511,569 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 中 |
-| 8 | [pingdotgg/t3os](https://github.com/pingdotgg/t3os) | t3os 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 12 | 1,242 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★☆☆☆ | 高 |
-| 9 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | ai-image-video-generators-no-filter 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 11 | 1,779 | 未知 | `AI 编程` `开发工具` `工作流` `多模态` `模型推理` | ★★☆☆☆ | 低 |
-| 10 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | reverse-api-engineer 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 11 | 12,565 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★☆☆ | 高 |
+| 1 | [fursonek/smooth](https://github.com/fursonek/smooth) | smooth 围绕「A bar, home panel, Start and window switcher for Windows 11, written in Rust」提供 AI 相关开源能力，适合快速评估和原型验证。 | 21 | 8,089 | Rust | `大模型` `智能体` `RAG` `AI 编程` `NLP` | ★★★☆☆ | 中 |
+| 2 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | -NSFW-AI-Image-Video-Generator 围绕「2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitatio…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 20 | 2,373 | 未知 | `多模态` `NLP` `高增长` | ★★☆☆☆ | 低 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 18 | 216,651 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 4 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | everything 把 AI 工程知识组织成可跟练路径，适合系统学习和团队培训。 | 16 | 13,685 | JavaScript | `AI 教程` `学习路径` `工程实践` `AI 编程` `多模态` | ★★★☆☆ | 中 |
+| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | reverse-api-engineer 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 16 | 13,663 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★☆☆ | 高 |
+| 6 | [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | superdesk 用 LLM 串联行情、新闻和看板，适合验证投研分析自动化。 | 16 | 1,632 | 未知 | `金融分析` `投研` `自动化` `智能体` `AI 编程` | ★★☆☆☆ | 高 |
+| 7 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 12 | 81,463 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 8 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Strata 围绕「Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 12 | 70,190 | C++ | `模型推理` `大模型` `智能体` `RAG` `AI 编程` | ★★★★☆ | 高 |
+| 9 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 11 | 25,509 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★★☆ | 高 |
+| 10 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | agent-wechat 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 11 | 2,303 | Rust | `智能体` `自动化` `工具调用` `RAG` `AI 编程` | ★★☆☆☆ | 高 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-26.json](data/2026-12-26.json)
-- Markdown 归档：[reports/2026-12-26.md](reports/2026-12-26.md)
+- JSON 数据：[data/2026-12-27.json](data/2026-12-27.json)
+- Markdown 归档：[reports/2026-12-27.md](reports/2026-12-27.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
