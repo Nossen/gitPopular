@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-30 (Asia/Shanghai)
+## 最新榜单：2026-12-31 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | tinyasr 围绕「Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 7…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 41 | 10,684 | HTML | `多模态` `RAG` `模型推理` `视觉 AI` `NLP` | ★★★☆☆ | 中 |
-| 2 | [cursor/plugins](https://github.com/cursor/plugins) | plugins 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 21 | 32,242 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `RAG` | ★★★★☆ | 中 |
-| 3 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | agent-sprite-forge 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 19 | 14,547 | Python | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★☆☆ | 中 |
-| 4 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 17 | 225,462 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 16 | 59,392 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 6 | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | raea 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 8,706 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 15 | 31,668 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★★☆ | 高 |
-| 8 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 14 | 516,856 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 中 |
-| 9 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | everything 把 AI 工程知识组织成可跟练路径，适合系统学习和团队培训。 | 13 | 18,666 | JavaScript | `AI 教程` `学习路径` `工程实践` `AI 编程` `多模态` | ★★★☆☆ | 中 |
-| 10 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 12 | 85,826 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | wet-pixels 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 29 | 3,544 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
+| 2 | [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | tinyasr 围绕「Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 7…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 28 | 14,106 | HTML | `多模态` `RAG` `模型推理` `视觉 AI` `NLP` | ★★★☆☆ | 中 |
+| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 228,019 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
+| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 13 | 60,745 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
+| 5 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 12 | 518,157 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 中 |
+| 6 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | nv-uefi-unlocker 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 12 | 7,410 | Rust | `AI 视频` `内容生产` `多模态` `大模型` `Rust` | ★★★☆☆ | 中 |
+| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | firecrawl 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 11 | 227,115 | TypeScript | `联网 Agent` `信息抓取` `自动化` `智能体` `大模型` | ★★★★★ | 高 |
+| 8 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | agent-sprite-forge 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 15,726 | Python | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★☆☆ | 中 |
+| 9 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | Trapman 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 10 | 1,204 | JavaScript | `安全研究` `工具链` `Agent` `智能体` `RAG` | ★★☆☆☆ | 高 |
+| 10 | [cursor/plugins](https://github.com/cursor/plugins) | plugins 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 33,835 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `RAG` | ★★★★☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-30.json](data/2026-12-30.json)
-- Markdown 归档：[reports/2026-12-30.md](reports/2026-12-30.md)
+- JSON 数据：[data/2026-12-31.json](data/2026-12-31.json)
+- Markdown 归档：[reports/2026-12-31.md](reports/2026-12-31.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
