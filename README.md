@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2026-12-31 (Asia/Shanghai)
+## 最新榜单：2027-01-01 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | wet-pixels 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 29 | 3,544 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 2 | [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | tinyasr 围绕「Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 7…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 28 | 14,106 | HTML | `多模态` `RAG` `模型推理` `视觉 AI` `NLP` | ★★★☆☆ | 中 |
-| 3 | [stablyai/orca](https://github.com/stablyai/orca) | orca 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 228,019 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `自动化` | ★★★★★ | 高 |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX 用 AI agent 复刻网站结构和视觉细节，适合迁移自有站点或学习前端实现。 | 13 | 60,745 | Go | `前端生成` `网站复刻` `AI 编程` `智能体` `大模型` | ★★★★☆ | 高 |
-| 5 | [morluto/rea](https://github.com/morluto/rea) | rea 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 12 | 518,157 | TypeScript | `安全研究` `工具链` `Agent` `AI 编程` `MCP` | ★★★★★ | 中 |
-| 6 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | nv-uefi-unlocker 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 12 | 7,410 | Rust | `AI 视频` `内容生产` `多模态` `大模型` `Rust` | ★★★☆☆ | 中 |
-| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | firecrawl 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 11 | 227,115 | TypeScript | `联网 Agent` `信息抓取` `自动化` `智能体` `大模型` | ★★★★★ | 高 |
-| 8 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | agent-sprite-forge 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 15,726 | Python | `AI 编程` `开发工具` `工作流` `大模型` `智能体` | ★★★☆☆ | 中 |
-| 9 | [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | Trapman 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 10 | 1,204 | JavaScript | `安全研究` `工具链` `Agent` `智能体` `RAG` | ★★☆☆☆ | 高 |
-| 10 | [cursor/plugins](https://github.com/cursor/plugins) | plugins 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 10 | 33,835 | TypeScript | `AI 编程` `开发工具` `工作流` `智能体` `RAG` | ★★★★☆ | 中 |
+| 1 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | reverse-api-engineer 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 21 | 18,065 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★☆☆ | 中 |
+| 2 | [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | tinyasr 围绕「Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 7…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 19 | 15,824 | HTML | `多模态` `RAG` `模型推理` `视觉 AI` `NLP` | ★★★☆☆ | 中 |
+| 3 | [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing) | brainmaxxing 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 18 | 3,304 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `大模型` | ★★★☆☆ | 中 |
+| 4 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | wet-pixels 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 17 | 5,037 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
+| 5 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | bleed 围绕「A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 16 | 1,862 | 未知 | `MCP` `RAG` `智能体` `AI 编程` `多模态` | ★★☆☆☆ | 高 |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 16 | 33,832 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★★☆ | 高 |
+| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | firecrawl 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 16 | 228,069 | TypeScript | `联网 Agent` `信息抓取` `自动化` `智能体` `大模型` | ★★★★★ | 高 |
+| 8 | [hindsightai/flywheel](https://github.com/hindsightai/flywheel) | flywheel 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 16 | 1,918 | TypeScript | `上下文管理` `Agent` `Token 优化` `智能体` `AI 编程` | ★★☆☆☆ | 高 |
+| 9 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 15 | 78,959 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
+| 10 | [fursonek/smooth](https://github.com/fursonek/smooth) | smooth 围绕「A bar, home panel, Start and window switcher for Windows 11, written in Rust」提供 AI 相关开源能力，适合快速评估和原型验证。 | 14 | 15,096 | Rust | `多模态` `大模型` `智能体` `RAG` `AI 编程` | ★★★☆☆ | 中 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2026-12-31.json](data/2026-12-31.json)
-- Markdown 归档：[reports/2026-12-31.md](reports/2026-12-31.md)
+- JSON 数据：[data/2027-01-01.json](data/2027-01-01.json)
+- Markdown 归档：[reports/2027-01-01.md](reports/2027-01-01.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
