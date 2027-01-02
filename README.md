@@ -2,25 +2,25 @@
 
 > 自动统计北京时间昨日 GitHub 新增 stars 最快的 AI 相关开源项目，并用中文解释项目作用与潜在应用场景。
 
-## 最新榜单：2027-01-01 (Asia/Shanghai)
+## 最新榜单：2027-01-02 (Asia/Shanghai)
 
 | 排名 | 项目 | 一句话亮点 | 昨日新增 stars | 当前 stars | 语言 | 标签 | 推荐 | 接入 |
 | --- | --- | --- | ---: | ---: | --- | --- | ---: | --- |
-| 1 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | reverse-api-engineer 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 21 | 18,065 | Python | `安全研究` `工具链` `Agent` `AI 编程` `大模型` | ★★★☆☆ | 中 |
-| 2 | [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | tinyasr 围绕「Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 7…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 19 | 15,824 | HTML | `多模态` `RAG` `模型推理` `视觉 AI` `NLP` | ★★★☆☆ | 中 |
-| 3 | [poteto/brainmaxxing](https://github.com/poteto/brainmaxxing) | brainmaxxing 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 18 | 3,304 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 4 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | wet-pixels 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 17 | 5,037 | Python | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★☆☆ | 中 |
-| 5 | [anomalyco/bleed](https://github.com/anomalyco/bleed) | bleed 围绕「A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 16 | 1,862 | 未知 | `MCP` `RAG` `智能体` `AI 编程` `多模态` | ★★☆☆☆ | 高 |
-| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Decepticon 把安全研究工具链和知识库组织成 Agent 可调用的工作流。 | 16 | 33,832 | Python | `安全研究` `工具链` `Agent` `智能体` `大模型` | ★★★★☆ | 高 |
-| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | firecrawl 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 16 | 228,069 | TypeScript | `联网 Agent` `信息抓取` `自动化` `智能体` `大模型` | ★★★★★ | 高 |
-| 8 | [hindsightai/flywheel](https://github.com/hindsightai/flywheel) | flywheel 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 16 | 1,918 | TypeScript | `上下文管理` `Agent` `Token 优化` `智能体` `AI 编程` | ★★☆☆☆ | 高 |
-| 9 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | hindsight 帮 Agent 压缩上下文和工具输出，降低 token 成本并保留关键信息。 | 15 | 78,959 | Python | `上下文管理` `Agent` `Token 优化` `智能体` `RAG` | ★★★★☆ | 高 |
-| 10 | [fursonek/smooth](https://github.com/fursonek/smooth) | smooth 围绕「A bar, home panel, Start and window switcher for Windows 11, written in Rust」提供 AI 相关开源能力，适合快速评估和原型验证。 | 14 | 15,096 | Rust | `多模态` `大模型` `智能体` `RAG` `AI 编程` | ★★★☆☆ | 中 |
+| 1 | [zzzgydi/verge](https://github.com/zzzgydi/verge) | verge 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 22 | 3,364 | Rust | `智能体` `自动化` `工具调用` `AI 编程` `模型推理` | ★★★☆☆ | 高 |
+| 2 | [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) | odysseus 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 19 | 99,889 | Python | `智能体` `自动化` `工具调用` `RAG` `多模态` | ★★★★☆ | 高 |
+| 3 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | nv-uefi-unlocker 把 AI 编程助手扩展成视频生产工作流，适合从脚本到成片的自动化验证。 | 18 | 10,854 | Rust | `AI 视频` `内容生产` `多模态` `智能体` `大模型` | ★★★☆☆ | 高 |
+| 4 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | dsh-Go 面向 AI 编程工作流，帮助代码代理更稳定地理解、修改或交付项目。 | 16 | 89,886 | Dart | `AI 编程` `开发工具` `工作流` `智能体` `大模型` | ★★★★☆ | 高 |
+| 5 | [FalconGlide43/gta-6-vodka-launcher](https://github.com/FalconGlide43/gta-6-vodka-launcher) | gta-6-vodka-launcher 围绕「GTA 6 Vodka Launcher — free installer for Grand Theft Auto VI on Windows. Full game, Vice City, all missions, 4K 60 FPS. Download and play.」提供 AI 相关开源能力，适合快速评估和原型验证。 | 16 | 728 | 未知 | `多模态` `高增长` | ★★☆☆☆ | 低 |
+| 6 | [dkaraush/tinyasr](https://github.com/dkaraush/tinyasr) | tinyasr 围绕「Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 7…」提供 AI 相关开源能力，适合快速评估和原型验证。 | 15 | 17,160 | HTML | `AI 编程` `RAG` `多模态` `模型推理` `视觉 AI` | ★★★☆☆ | 中 |
+| 7 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | firecrawl 为 Agent 接入网页和社媒信息源，让研究和监测流程更自动化。 | 15 | 229,088 | TypeScript | `联网 Agent` `信息抓取` `自动化` `智能体` `大模型` | ★★★★★ | 高 |
+| 8 | [fursonek/smooth](https://github.com/fursonek/smooth) | smooth 围绕「A bar, home panel, Start and window switcher for Windows 11, written in Rust」提供 AI 相关开源能力，适合快速评估和原型验证。 | 15 | 16,460 | Rust | `多模态` `大模型` `智能体` `RAG` `AI 编程` | ★★★☆☆ | 中 |
+| 9 | [mattpocock/skills](https://github.com/mattpocock/skills) | skills 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 15 | 365,875 | Shell | `智能体` `自动化` `工具调用` `AI 编程` `大模型` | ★★★★★ | 低 |
+| 10 | [cloudflare/computer](https://github.com/cloudflare/computer) | computer 提供 Agent 工具、技能或工作流能力，适合扩展自动化任务边界。 | 14 | 11,649 | TypeScript | `智能体` `自动化` `工具调用` `AI 编程` `多模态` | ★★★☆☆ | 高 |
 
 ## 数据与归档
 
-- JSON 数据：[data/2027-01-01.json](data/2027-01-01.json)
-- Markdown 归档：[reports/2027-01-01.md](reports/2027-01-01.md)
+- JSON 数据：[data/2027-01-02.json](data/2027-01-02.json)
+- Markdown 归档：[reports/2027-01-02.md](reports/2027-01-02.md)
 - 最新 JSON：[data/latest.json](data/latest.json)
 
 ## 自动更新
